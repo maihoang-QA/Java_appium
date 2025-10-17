@@ -1,0 +1,21 @@
+1. Automation test có 3 thành phần:
+- java
+- Muốn comminicate > Dùng appium client libraries (thirt-party) dùng những thư viện hàm bên trong nó thì
+nó mới bit để comminicate dc
+- Có 1 cái appium server đứng giữa
+- Có client (client của appium server). Đối vs Android thì có appiumbootstrap.jar.
+Đối vs IOS là WebDriver Agent
+- Để appiumbootstrap.jar điều khiên dc application cuả mình nó sẽ dựa trên framework nào đó
+> Vs Android là Chrome. IOS là XCUITEST Framework
+- Cài đăt:
++ node js bản LTS
++ appium server: npm i appium -g
++ android studio commandlinetools
++ setup android_home và android_sdk_root
+
+2. Câu lệnh để gọi emulator (máy ảo) ra
+adb kill-server
+adb start-server
+emulator -avd android_29
+> Sau khi emulator dc start lên thì đánh câu lệnh này để kiểm tra list devices xem ok chưa
+adb devices
